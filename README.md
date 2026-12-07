@@ -1,4 +1,7 @@
-### 📁 GitHub Structure - Ippadi irukanum:
+🔗 Live project Link 
+https://onecompiler.com/c/45bdeanhm
+
+
 recipe-idea-finder/
 ├── main.c
 ├── README.md
