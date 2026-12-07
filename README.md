@@ -1,162 +1,201 @@
-### 📁 Repo Name:
-`recipe-idea-finder`
-
-### 📁 GitHub la ippadi irukanum:
+### 📁 GitHub Structure - Ippadi irukanum:
 recipe-idea-finder/
 ├── main.c
-└── README.md
+├── README.md
+└── HANDBOOK.md  <-- Idhu thaan pudusu!
 ---
 
-### 1️⃣ `main.c` - Copy pannu
-#include <stdio.h>
-#include <string.h>
+### 📖 `HANDBOOK.md` - Full Handbook (Copy pannidu)
+# 🍳 RECIPE IDEA FINDER - HANDBOOK
+### Unkitta Irukura Ingredients Vachu, Enna Samaykalam Nu Kandupudikira Kaiyedu
 
-void showRecipe(char name[], char ingredients[], char steps[], char time[], char cost[]) {
-    printf("\n----------------------------------\n");
-    printf("🍳 %s\n", name);
-    printf("Ingredients: %s\n", ingredients);
-    printf("Steps: %s\n", steps);
-    printf("Time: %s | Cost: %s\n", time, cost);
-    printf("----------------------------------\n");
-}
+👤 Author: malini03051009-ops
+💻 Language: C Language
+📚 Project: Recipe Idea Finder
 
-int main() {
-    int choice;
-    char ing[50];
+---
 
-    printf("\n==========================================\n");
-    printf("  🍳 RECIPE IDEA FINDER - in C\n");
-    printf("  Author: malini03052009-ops\n");
-    printf("==========================================\n");
+## 📌 TABLE OF CONTENTS
+1. Introduction - Recipe Idea Finder na enna?
+2. Chapter 1 - Recipe Basics
+3. Chapter 2 - Ingredient vachu Recipe Kandupudikira Method
+4. Chapter 3 - Breakfast Recipes
+5. Chapter 4 - Lunch Recipes
+6. Chapter 5 - Dinner Recipes
+7. Chapter 6 - 5 Mins Quick Recipes
+8. Chapter 7 - Budget Recipes (Rs.20 kulla)
+9. Chapter 8 - Healthy Recipes
+10. Chapter 9 - Common Mistakes
+11. Chapter 10 - Final Project Ideas
 
-    while(1) {
-        printf("\n--- MENU ---\n");
-        printf("1. Ingredient vachu Thedu\n");
-        printf("2. Ellam Recipes Paaru\n");
-        printf("3. Breakfast Recipes\n");
-        printf("4. Lunch Recipes\n");
-        printf("5. Dinner Recipes\n");
-        printf("6. 5 Mins Quick Recipes\n");
-        printf("7. Surprise Recipe\n");
-        printf("0. Exit\n");
-        printf("Un choice: ");
-        scanf("%d", &choice);
+---
 
-        if(choice == 0) {
-            printf("\nThanks! Sapadu super ah samaichidu! 😋\n");
-            break;
-        }
-        else if(choice == 1) {
-            printf("Ingredient sollu (egg / potato / banana / tomato / milk / rice / bread): ");
-            scanf("%s", ing);
-            if(strstr(ing, "egg") != NULL) {
-                showRecipe("Onion Omelette", "Egg, Onion, Salt, Chilli", "1. Egg adichu onion mix pannu. 2. Pan la fry pannu.", "5 mins", "Rs.20");
-                showRecipe("Tomato Egg Fry", "Tomato, Egg, Onion", "1. Onion fry pannu. 2. Tomato add pannu. 3. Egg oothi kilari vidu.", "10 mins", "Rs.30");
-            }
-            else if(strstr(ing, "potato") != NULL) {
-                showRecipe("Potato Fry", "Potato, Chilli Powder, Salt", "1. Potato thin ah cut pannu. 2. Oil la crispy ah fry pannu.", "15 mins", "Rs.30");
-                showRecipe("Potato Masala", "Potato, Onion, Tomato", "1. Potato boil pannu. 2. Onion tomato vachu masala pannu.", "20 mins", "Rs.40");
-            }
-            else if(strstr(ing, "banana") != NULL) {
-                showRecipe("Banana Smoothie", "Banana, Milk, Sugar", "1. Banana + Milk + Sugar mixi la podu. 2. Ice potu kudichidu!", "5 mins", "Rs.25");
-            }
-            else if(strstr(ing, "tomato") != NULL) {
-                showRecipe("Tomato Chutney", "Tomato, Chilli, Salt", "1. Tomato fry pannu. 2. Mixi la araichu thalichidu.", "10 mins", "Rs.20");
-                showRecipe("Tomato Rice", "Tomato, Rice, Onion", "1. Tomato masala pannu. 2. Rice mix panni kilari vidu.", "20 mins", "Rs.40");
-            }
-            else if(strstr(ing, "milk") != NULL) {
-                showRecipe("Badam Milk", "Milk, Badam, Sugar", "1. Milk soodu pannu. 2. Badam powder + Sugar mix pannu.", "10 mins", "Rs.30");
-                showRecipe("Tea", "Milk, Tea Powder, Sugar, Water", "1. Water boil pannu. 2. Tea powder + Milk + Sugar potu filter pannu.", "5 mins", "Rs.10");
-            }
-            else if(strstr(ing, "rice") != NULL) {
-                showRecipe("Curd Rice", "Rice, Curd, Salt", "1. Rice aara vachu. 2. Curd + Salt mix panni thalichidu.", "5 mins", "Rs.20");
-                showRecipe("Lemon Rice", "Rice, Lemon, Chilli", "1. Rice vachu. 2. Lemon juice + thalippu potu mix pannu.", "10 mins", "Rs.25");
-            }
-            else if(strstr(ing, "bread") != NULL) {
-                showRecipe("Bread Omelette", "Bread, Egg, Onion", "1. Egg fry pannu. 2. Bread mela vachu saapidu.", "8 mins", "Rs.30");
-                showRecipe("Bread Jam", "Bread, Jam, Butter", "1. Bread la butter + Jam thadavi saapidu.", "2 mins", "Rs.15");
-            }
-            else {
-                printf("\nSorry! egg / potato / banana / tomato / milk / rice / bread try pannu.\n");
-            }
-        }
-        else if(choice == 2) {
-            showRecipe("Onion Omelette", "Egg, Onion, Salt", "Egg adichu fry pannu.", "5 mins", "Rs.20");
-            showRecipe("Potato Fry", "Potato, Chilli Powder", "Crispy ah fry pannu.", "15 mins", "Rs.30");
-            showRecipe("Banana Smoothie", "Banana, Milk", "Mixi la adichidu.", "5 mins", "Rs.25");
-            showRecipe("Tomato Chutney", "Tomato, Chilli", "Araichu thalichidu.", "10 mins", "Rs.20");
-            showRecipe("Curd Rice", "Rice, Curd", "Mix panni thalichidu.", "5 mins", "Rs.20");
-        }
-        else if(choice == 3) {
-            showRecipe("Bread Omelette", "Bread, Egg", "Egg fry panni bread la vai.", "8 mins", "Rs.30");
-            showRecipe("Banana Smoothie", "Banana, Milk", "Mixi la adichidu.", "5 mins", "Rs.25");
-            showRecipe("Tea", "Milk, Tea Powder", "Boil panni kudichidu.", "5 mins", "Rs.10");
-        }
-        else if(choice == 4) {
-            showRecipe("Tomato Rice", "Tomato, Rice", "Masala panni rice mix pannu.", "20 mins", "Rs.40");
-            showRecipe("Curd Rice", "Rice, Curd", "Mix panni thalichidu.", "5 mins", "Rs.20");
-            showRecipe("Potato Fry", "Potato, Chilli", "Crispy ah fry pannu.", "15 mins", "Rs.30");
-        }
-        else if(choice == 5) {
-            showRecipe("Potato Masala", "Potato, Onion, Tomato", "Boil panni masala pannu.", "20 mins", "Rs.40");
-            showRecipe("Tomato Egg Fry", "Tomato, Egg", "Kilari vidu.", "10 mins", "Rs.30");
-            showRecipe("Badam Milk", "Milk, Badam", "Soodu panni kudichidu.", "10 mins", "Rs.30");
-        }
-        else if(choice == 6) {
-            showRecipe("Bread Jam", "Bread, Jam", "Thadavi saapidu.", "2 mins", "Rs.15");
-            showRecipe("Banana Smoothie", "Banana, Milk", "Mixi la adichidu.", "5 mins", "Rs.25");
-            showRecipe("Curd Rice", "Rice, Curd", "Mix pannidu.", "5 mins", "Rs.20");
-            showRecipe("Tea", "Milk, Tea Powder", "Boil panni kudichidu.", "5 mins", "Rs.10");
-        }
-        else if(choice == 7) {
-            printf("\n🎲 Surprise Recipe!\n");
-            showRecipe("Banana Smoothie", "Banana, Milk, Sugar", "1. Banana + Milk + Sugar mixi la podu. 2. Ice potu kudichidu!", "5 mins", "Rs.25");
-        }
-        else {
-            printf("Wrong choice! 0-7 kulla kudu.\n");
-        }
-    }
-    return 0;
-}
-### 2️⃣ `README.md` - Copy pannu
-# 🍳 Recipe Idea Finder - in C Language
-Unkitta irukura ingredients vachu recipe kandupudikira simple app - implemented in C Language.
+## 📖 INTRODUCTION: Recipe Idea Finder na enna?
 
+Veetla fridge la enna iruku nu paathu, "Inniki enna samaykaradhu?" nu yosikira prachanaiku solution thaan Recipe Idea Finder.
+
+**Example:**
+Veetla Egg mattum iruku -> Omelette seyyalam
+Veetla Banana + Milk iruku -> Smoothie seyyalam
+Veetla Rice + Curd iruku -> Curd Rice seyyalam
+
+Idha thaan namma C Program la pannurom.
+
+**Formula:**
+> INGREDIENT + TIME + BUDGET = PERFECT RECIPE
+
+---
+
+## 📖 CHAPTER 1: RECIPE BASICS
+
+Oru Recipe ku 4 vishayam mukkiyam:
+1. **Name:** Recipe oda peru - Ex: Onion Omelette
+2. **Ingredients:** Enna enna thevai - Ex: Egg, Onion, Salt
+3. **Steps:** Epdi seyyanum - Ex: Egg adichu fry pannu
+4. **Time & Cost:** Evlo neram, evlo kasu - Ex: 5 mins, Rs.20
+
+**Bad Idea:**
+"Enna samaykaradhu nu theriyama summa nikkuradhu"
+
+**Good Idea:**
+"Veetla enna iruku nu paathu, adha vachu recipe theduradhu"
+
+---
+
+## 📖 CHAPTER 2: INGREDIENT VACHU RECIPE KANDUPUDIKIRA METHOD
+
+| Unkitta Irukuradhu | Nee Seyyalam |
+| :--- | :--- |
+| Egg | Onion Omelette, Tomato Egg Fry, Boiled Egg |
+| Potato | Potato Fry, Potato Masala |
+| Banana | Banana Smoothie, Banana Fry |
+| Tomato | Tomato Chutney, Tomato Rice |
+| Milk | Badam Milk, Tea |
+| Rice | Curd Rice, Lemon Rice, Tomato Rice |
+| Bread | Bread Omelette, Bread Jam |
+
+**Rule:** Oru ingredient irundha podhum, adhula 2 recipe seyyalam.
+
+---
+
+## 📖 CHAPTER 3: BREAKFAST RECIPES - 🌅
+
+Kaala la light ah, seekiram seyyanum.
+1. **Bread Omelette** - Bread, Egg - 8 mins - Rs.30
+2. **Banana Smoothie** - Banana, Milk - 5 mins - Rs.25
+3. **Tea** - Milk, Tea Powder - 5 mins - Rs.10
+4. **Bread Jam** - Bread, Jam - 2 mins - Rs.15
+
+**Tip:** Breakfast ku eppovume 5-8 mins recipe thaan best.
+
+---
+
+## 📖 CHAPTER 4: LUNCH RECIPES - ☀️
+
+Madhiyam konjam heavy ah sapidanum.
+1. **Tomato Rice** - Tomato, Rice - 20 mins - Rs.40
+2. **Curd Rice** - Rice, Curd - 5 mins - Rs.20
+3. **Potato Fry** - Potato, Chilli - 15 mins - Rs.30
+4. **Potato Masala** - Potato, Onion - 20 mins - Rs.40
+
+**Tip:** Rice irundha, Curd Rice thaan easiest lunch.
+
+---
+
+## 📖 CHAPTER 5: DINNER RECIPES - 🌙
+
+Night light ah sapidanum.
+1. **Potato Masala** - Potato, Onion, Tomato - 20 mins - Rs.40
+2. **Tomato Egg Fry** - Tomato, Egg - 10 mins - Rs.30
+3. **Badam Milk** - Milk, Badam - 10 mins - Rs.30
+
+**Tip:** Dinner ku romba heavy ah sapidakudadhu.
+
+---
+
+## 📖 CHAPTER 6: 5 MINS QUICK RECIPES - ⚡
+
+Time illana idha sei:
+1. **Bread Jam** - 2 mins - Rs.15
+2. **Banana Smoothie** - 5 mins - Rs.25
+3. **Curd Rice** - 5 mins - Rs.20
+4. **Tea** - 5 mins - Rs.10
+
+---
+
+## 📖 CHAPTER 7: BUDGET RECIPES - Rs.20 Kulla
+
+Kasammiyam illa na kooda tasty ah sapidalam:
+1. **Tea** - Rs.10
+2. **Boiled Egg** - Rs.10
+3. **Bread Jam** - Rs.15
+4. **Curd Rice** - Rs.20
+5. **Tomato Chutney** - Rs.20
+
+---
+
+## 📖 CHAPTER 8: HEALTHY RECIPES
+
+1. **Boiled Egg** - Protein jasthi
+2. **Banana Smoothie** - Energy jasthi
+3. **Curd Rice** - Vayituku nalladhu
+4. **Badam Milk** - Memory ku nalladhu
+
+---
+
+## 📖 CHAPTER 9: COMMON MISTAKES - Beginners seyyara thappu
+
+1. **Thappu:** Salt ah romba potrudradhu
+   **Correct:** Konjam konjam ah potu taste paaru
+
+2. **Thappu:** Oil ah romba oothuradhu
+   **Correct:** 1-2 spoon podhum
+
+3. **Thappu:** Gas ah high la vachuradhu
+   **Correct:** Medium flame la vachu sei, karugadhu
+
+4. **Thappu:** Recipe paakama seyyuradhu
+   **Correct:** Munnadiye ingredients ellam eduthu vachiko
+
+---
+
+## 📖 CHAPTER 10: FINAL PROJECT IDEAS
+
+Indha Handbook ah vachu nee innum perusa pannalam:
+1. Veg / Non-Veg nu pirichu kaatradhu
+2. Calorie Calculator add pannuradhu
+3. Weekly Meal Planner add pannuradhu
+4. User kitta irukura ingredient ah ketu, recipe suggest pannuradhu
+
+---
+
+## 🏆 CONCLUSION
+
+Recipe Idea Finder na periya vishayam illa. Veetla enna iruku nu paathu, adha vachu tasty ah samaykalam nu katradhu thaan.
+
+**Nee ippo enna kathukita?**
+1. Ingredient vachu recipe kandupudikira method
+2. Breakfast / Lunch / Dinner plan pannuradhu
+3. Budget la samaykalam
+
+**Sapadu super ah samaichidu! 😋**
+
+---
 👤 Author: malini03052009-ops
-
-## 🚀 What is this?
-Ingredient type panna, adha vachu enna samaykalam nu sollum.
-
-## 📚 Features
-1. Ingredient vachu Thedu - 7 Ingredients
-2. Ellam Recipes Paaru
-3. Breakfast / Lunch / Dinner Menu
-4. 5 Mins Quick Recipes
-5. Surprise Recipe
-6. Time + Cost kooda kaatum
-
-## 📚 What You Will Learn
-1. How to use if-else in real project
-2. How to use string in C
-3. How to use functions in C
-4. How to make menu based app in C
-
-## 💻 How to Run
-### Option 1: Online (Mobile)
-Copy main.c > Go to onecompiler.com/c > Paste and Tap Run
-
-### Option 2: On Computer
-gcc main.c -o recipe
-./recipe
-
-### Option 3: On Mobile App
-Install Cxxdroid from Play Store > Open main.c > Tap Run
 ---
 
 ### 📤 GitHub la epdi podanum?
 
-1. GitHub -> *New Repository* -> Name: `recipe-idea-finder` -> Create
-2. *Add file > Create new file* -> Name: `main.c` -> Code paste pannu -> *Commit*
-3. *Add file > Create new file* -> Name: `README.md` -> Code paste pannu -> *Commit*
+1. Un Repo la poi *Add file > Create new file*
+2. File name la `HANDBOOK.md` nu podu
+3. Mela irukura full handbook ah paste pannu
+4. *Commit changes* click pannu
 
-Mudinjiduchu! 🏆 GitHub link kedacha anupu pa!
+Mudinjiduchu! Ippo un repo la:
+- `main.c` = Project Code
+- `README.md` = Project Intro
+- `HANDBOOK.md` = Full Handbook
+
+Idhu thaan avanga ketta maari perfect ah irukum! 🏆
+
+Nee http://HANDBOOK.md ah potacha? Link anupu pa, naan paathu sollren!
